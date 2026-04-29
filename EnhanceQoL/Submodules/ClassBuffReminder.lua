@@ -3125,7 +3125,8 @@ function Reminder:RefreshProviderCache(force)
 	provider = finalizeResolvedProvider(provider)
 	self.activeProvider = provider
 	self.hasProviderCached = provider ~= nil
-	self.runtimeProviderValid = true
+	self.runtimeProviderValid = self.hasProviderCached
+
 	return provider, self.hasProviderCached
 end
 
